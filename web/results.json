@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "checkpointStep": 2250,
+  "inputShape": [
+    256,
+    256,
+    3
+  ],
+  "sampleKind": "Repository training images; not a held-out evaluation",
+  "inference": "Precomputed with the original saved weights; no inference runs on the website",
+  "models": {
+    "AtoB": {
+      "checkpoint": "g_model_AtoB_002250.h5",
+      "sha256": "e1470ae4ae8f41628089b1d82625aceac9bbed42ca4c06d79946091e4ec6f133",
+      "parameters": 35276553,
+      "layers": 73,
+      "originalKerasVersion": "2.8.0"
+    },
+    "BtoA": {
+      "checkpoint": "g_model_BtoA_002250.h5",
+      "sha256": "0dfd8198ff79746704687cd058323597d7b94bb0c0e5bd458160c6b8007fdc4e",
+      "parameters": 35276553,
+      "layers": 73,
+      "originalKerasVersion": "2.8.0"
+    }
+  },
+  "runtime": {
+    "tensorflow": "2.20.0",
+    "python": "3.12.10"
+  },
+  "samples": [
+    {
+      "id": "atob-01",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #10.png",
+      "sourceSha256": "3c7a02202a1aece27e38dc6dcffdd5c5c059148dbf097b6f6081ccd0b25d139f",
+      "cycleMAE": 0.1199546605348587,
+      "cycleRMSE": 0.16928456723690033,
+      "offlineSeconds": 8.295,
+      "files": {
+        "input": "results/atob-01-input.png",
+        "generated": "results/atob-01-generated.png",
+        "reconstructed": "results/atob-01-reconstructed.png",
+        "error": "results/atob-01-error.png"
+      },
+      "sha256": {
+        "input": "c044f2cf2c1fe1ddb74487cf0597d2bf0ba7985c98656bc020ee52cf77ff642f",
+        "generated": "2cc2b9d1d961f2b4cf151332a290b9f219ca97c852032debcc754960108ba28e",
+        "reconstructed": "6554b4b0559872e4d75b165058d376165670a0555d21b85c347df53985f5f5b0",
+        "error": "fbb04b6850facc5258372c35026cefab2549734c972ccd3ca0b6ad5300ad2fb5"
+      }
+    },
+    {
+      "id": "atob-02",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #16.png",
+      "sourceSha256": "4d94dae51cf28220ef1626de9335501666a87e84a2ad6165014c99a2f6f753d1",
+      "cycleMAE": 0.120233453810215,
+      "cycleRMSE": 0.16745449602603912,
+      "offlineSeconds": 8.143,
+      "files": {
+        "input": "results/atob-02-input.png",
+        "generated": "results/atob-02-generated.png",
+        "reconstructed": "results/atob-02-reconstructed.png",
+        "error": "results/atob-02-error.png"
+      },
+      "sha256": {
+        "input": "82dbf0184c95573ef68c3cb5e808e617658bf6e015a28d6284b623c94f742ba1",
+        "generated": "ea90d0188aa4c4ff3a3bd58ca9b82fa96b48fad941fca257d64d655c2d3d2efb",
+        "reconstructed": "1767a4e2f1024874633f970c3500fbb3254402ace7daa7e3ea75250730a9cda3",
+        "error": "5ef2d5749527b47c556396ee7f2a5eb7cf41c08c8b680dc1fdba73ed5cbf4298"
+      }
+    },
+    {
+      "id": "atob-03",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #25.png",
+      "sourceSha256": "1a5e203c601c856c55408ffb824bfc9b5cf6a49ffcfa6199dfd53c6bee489c61",
+      "cycleMAE": 0.1188158243894577,
+      "cycleRMSE": 0.16025221347808838,
+      "offlineSeconds": 8.124,
+      "files": {
+        "input": "results/atob-03-input.png",
+        "generated": "results/atob-03-generated.png",
+        "reconstructed": "results/atob-03-reconstructed.png",
+        "error": "results/atob-03-error.png"
+      },
+      "sha256": {
+        "input": "88479e37b9c193957e9ef9bf20265b64fc15b470d79d2ee49ab40bd3fd1b56ff",
+        "generated": "1e3c88cb55bdef677d36b7d5556b78767f9f3290ec393b02f49d1e59cfb2e0dd",
+        "reconstructed": "c1f18ee371b1f2365d0addea4e179bdc3b5bc59e2430ea1508d149ae8e46a150",
+        "error": "31dd5550f4cbc3a619f36c59f507bc1568aea04851bb40e1e6a118314c90d655"
+      }
+    },
+    {
+      "id": "atob-04",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #31.png",
+      "sourceSha256": "40ec6a5483a96b2e96048244a47ffa26f030954209456c44d25dd4fefbb0461b",
+      "cycleMAE": 0.1200624629855156,
+      "cycleRMSE": 0.15737801790237427,
+      "offlineSeconds": 8.298,
+      "files": {
+        "input": "results/atob-04-input.png",
+        "generated": "results/atob-04-generated.png",
+        "reconstructed": "results/atob-04-reconstructed.png",
+        "error": "results/atob-04-error.png"
+      },
+      "sha256": {
+        "input": "a2ffef3a90f7171b6f779ce56f53dcd1a6fbba023e95b36744067d775754fa7e",
+        "generated": "89500c274e9c7e5eae6b49569dfaa32eef9fcb584e700137d10622b22a930aa8",
+        "reconstructed": "ac068fb6c99f33c6261b04d3f19f605769935e759b04090e70a21d9bfb71e505",
+        "error": "124274fef986b5f73c0fa5c6a69860ce0e665033d642f7b1b4f6463e9dee7502"
+      }
+    },
+    {
+      "id": "atob-05",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #37.png",
+      "sourceSha256": "a9679d2d7d15fe1c2864d5ee80cbeadf49b8c8287ecc161763ca0d88af99104a",
+      "cycleMAE": 0.12487874180078506,
+      "cycleRMSE": 0.16715717315673828,
+      "offlineSeconds": 8.19,
+      "files": {
+        "input": "results/atob-05-input.png",
+        "generated": "results/atob-05-generated.png",
+        "reconstructed": "results/atob-05-reconstructed.png",
+        "error": "results/atob-05-error.png"
+      },
+      "sha256": {
+        "input": "552f1e98598d7076614e12980273b21a24505996b9dcb94a4f4d6aa5ff174cbf",
+        "generated": "ebe0056d255f91c570661067d1a199380024f0fbfc70dde6dbb85ff7f10581e6",
+        "reconstructed": "71eeab0225e68f9b165289edcff151141655f15886d80def7ed9347caa72a552",
+        "error": "a46878423b7144c203df03d8275a0a91c440e29f96a305001ff9d4dd99231e4a"
+      }
+    },
+    {
+      "id": "atob-06",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #43.png",
+      "sourceSha256": "acc5a72ebdec536fe558f0149bae0164dc9aea175a6300a991de261c13f7d32b",
+      "cycleMAE": 0.1324528306722641,
+      "cycleRMSE": 0.1706860065460205,
+      "offlineSeconds": 8.194,
+      "files": {
+        "input": "results/atob-06-input.png",
+        "generated": "results/atob-06-generated.png",
+        "reconstructed": "results/atob-06-reconstructed.png",
+        "error": "results/atob-06-error.png"
+      },
+      "sha256": {
+        "input": "4682f219a5e7a192520816ea42250829419ecfe221892a9760c57abe7650a8df",
+        "generated": "760f17364819128d90ec59cc0934be5ddf938be99ddfe8ea917a489ed5f297a3",
+        "reconstructed": "5ca8d9cea4d89eadeb60fb71ce728d681efaae41e6b84166fe09a0acbcb8f722",
+        "error": "a1fad2fbc68ebfdc11e53ccd7c25564172bd342a280eea48082b1270b1f7f4a3"
+      }
+    },
+    {
+      "id": "atob-07",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #49.png",
+      "sourceSha256": "ed2abc64b124edf3c40745e12f59970ef3c6fde18b52b3b4891714f20837412f",
+      "cycleMAE": 0.14026761054992676,
+      "cycleRMSE": 0.17664475739002228,
+      "offlineSeconds": 8.078,
+      "files": {
+        "input": "results/atob-07-input.png",
+        "generated": "results/atob-07-generated.png",
+        "reconstructed": "results/atob-07-reconstructed.png",
+        "error": "results/atob-07-error.png"
+      },
+      "sha256": {
+        "input": "fecabbdb7a8de11ba9dc2f42becff710714d5020954e29eb67c4434204c2d32b",
+        "generated": "e9faef6c4c95973379c7737a8d9d2dfa01834e338bfb9f122eae5f892eb28f3e",
+        "reconstructed": "dbf9bb3e87bd8dde1cc3dfe5c4efaafbd21174eba9554db89893bbdd0deac26d",
+        "error": "fb08893d0237e88cb6dd16b016c39c330fe880f6a72482eddf279b0462dcfb7a"
+      }
+    },
+    {
+      "id": "atob-08",
+      "direction": "AtoB",
+      "source": "Tr1/TrainT1/Image #55.png",
+      "sourceSha256": "ba067b4eaaa760262eedb254fcac71c2fe973f70edc7484ab1588cd05edc98f5",
+      "cycleMAE": 0.14494185149669647,
+      "cycleRMSE": 0.17975276708602905,
+      "offlineSeconds": 8.118,
+      "files": {
+        "input": "results/atob-08-input.png",
+        "generated": "results/atob-08-generated.png",
+        "reconstructed": "results/atob-08-reconstructed.png",
+        "error": "results/atob-08-error.png"
+      },
+      "sha256": {
+        "input": "75038f29ab5bcee0cc3fc4ff31849ca55c05b4c0516938f3529ac0400e1f486a",
+        "generated": "08b67da1eafbecb85e3bb3c3a9d5602cb48e63f5bb8542cd052494cef2bd9e95",
+        "reconstructed": "50764c049e8a93c49bfa914ddfc1f8f783e5b2e1b614b0ccbb811582a5a6fe1c",
+        "error": "df34af518dc441467639e52f851e5d03b145f3605ad9930b542b61cb183b6722"
+      }
+    },
+    {
+      "id": "btoa-01",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #70.png",
+      "sourceSha256": "086bbc5662bd0b201dff0268d325a66fe809dabf3fc48ff60e038039bb464df8",
+      "cycleMAE": 0.08759845793247223,
+      "cycleRMSE": 0.1535673290491104,
+      "offlineSeconds": 8.082,
+      "files": {
+        "input": "results/btoa-01-input.png",
+        "generated": "results/btoa-01-generated.png",
+        "reconstructed": "results/btoa-01-reconstructed.png",
+        "error": "results/btoa-01-error.png"
+      },
+      "sha256": {
+        "input": "c8c441f061172419b081a0e104ee5b6568c78838d6a64fc375292e8d07f0bb02",
+        "generated": "d18ac5b471410d040fa14c07e5e338a68bea448209187bc2bf2ac46845ed7894",
+        "reconstructed": "e555d8a965350d9bd1c8356976884be8db5b582462484619bfadb1ff5d486253",
+        "error": "75afa7a6e1eb18a74820f650c639ec2e206869ef867def775f526b33bffb57aa"
+      }
+    },
+    {
+      "id": "btoa-02",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #76.png",
+      "sourceSha256": "2c7662f9d16895a79207951ec38e032c052d28ca0434d5c0826a2f22820dfab8",
+      "cycleMAE": 0.07877738028764725,
+      "cycleRMSE": 0.13972876965999603,
+      "offlineSeconds": 8.142,
+      "files": {
+        "input": "results/btoa-02-input.png",
+        "generated": "results/btoa-02-generated.png",
+        "reconstructed": "results/btoa-02-reconstructed.png",
+        "error": "results/btoa-02-error.png"
+      },
+      "sha256": {
+        "input": "f36dcd3d5a076a7cfd0e03e62a951b263b80c07eeebc79aea653722ec770f704",
+        "generated": "b49cee583ef43d4d8b909d8ea1d12466fa4290b1a108aadb4668f2ade66276f4",
+        "reconstructed": "a6cafaac8314beabbae4586f72e116a61a290f4e010d9b062b8c1c2254584a5c",
+        "error": "c0728ff3c6a2250d317c209a3ac9af0c10ce9efac1dd289f6c38e97532f07e5a"
+      }
+    },
+    {
+      "id": "btoa-03",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #82.png",
+      "sourceSha256": "6bfdf44f1d4afcc036927e30db9f1fa720cdb4774bb28dc180bc5a8cfbf4a3e1",
+      "cycleMAE": 0.07810071110725403,
+      "cycleRMSE": 0.13697093725204468,
+      "offlineSeconds": 8.158,
+      "files": {
+        "input": "results/btoa-03-input.png",
+        "generated": "results/btoa-03-generated.png",
+        "reconstructed": "results/btoa-03-reconstructed.png",
+        "error": "results/btoa-03-error.png"
+      },
+      "sha256": {
+        "input": "c542fb7d78d51e78330807f9ade61be8b165e0cebac7284ac19b0f849f1fbef6",
+        "generated": "dd463db04c78524772590062b105c59b8959e9ea6f93d4f1e08989e95a55ddb1",
+        "reconstructed": "5b2701006d1aa52ec4898e1c60fa8e53f4087bdbad7282c20d8dfdadbdb85969",
+        "error": "d6924094c9cafa182c6453870e19c798088e90dbc5153f02917aacf33dc0ae08"
+      }
+    },
+    {
+      "id": "btoa-04",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #89.png",
+      "sourceSha256": "6699c46906f62dc4540cc61bdc7b100348138208b1d7956375382dbe9e2de7a5",
+      "cycleMAE": 0.07343907654285431,
+      "cycleRMSE": 0.1301213651895523,
+      "offlineSeconds": 8.146,
+      "files": {
+        "input": "results/btoa-04-input.png",
+        "generated": "results/btoa-04-generated.png",
+        "reconstructed": "results/btoa-04-reconstructed.png",
+        "error": "results/btoa-04-error.png"
+      },
+      "sha256": {
+        "input": "8962d59cebf4b573a2f640914b2d45f9bd28c2644cf6c464fdfee27dcaad54e4",
+        "generated": "dc00cd278f9aa0ca3771925268607bcfc045fb5010309af2b6e16788db29bbc6",
+        "reconstructed": "e84d0cb887fadef9612da7fdffa3cb84e147de4c800e32915476a73256b8654a",
+        "error": "5c05f68dc2752391d3eef377d289bb9c114122f49dba1aca6b0a63c636abbc4e"
+      }
+    },
+    {
+      "id": "btoa-05",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #95.png",
+      "sourceSha256": "b439f70607230333f41cd50d4f07bdce7f0269c29aca08efc953afd6a7cb4342",
+      "cycleMAE": 0.06968411803245544,
+      "cycleRMSE": 0.11798755824565887,
+      "offlineSeconds": 8.282,
+      "files": {
+        "input": "results/btoa-05-input.png",
+        "generated": "results/btoa-05-generated.png",
+        "reconstructed": "results/btoa-05-reconstructed.png",
+        "error": "results/btoa-05-error.png"
+      },
+      "sha256": {
+        "input": "7b2acc0df02667871b44b71532aa9700b4260251a88f347aefb4df22245abb8f",
+        "generated": "448b428d8e34bbed2d52da0f828a9f5a35270308d318fae3bf77911a5da906da",
+        "reconstructed": "ddd502b61dfd04b986f23c687e5f4b14a5b9b9dab0f1d3b707eaff6db6ed78c6",
+        "error": "338f85300ef8739172d32eee5aab799915b679e61c3a84cbd3d9f4db2c608a5e"
+      }
+    },
+    {
+      "id": "btoa-06",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #112.png",
+      "sourceSha256": "9834814d52d8169d8f3fa8aaf3ef35c8a5242442c9fc0d68466bb4e7b5eda5d3",
+      "cycleMAE": 0.06969290971755981,
+      "cycleRMSE": 0.11580650508403778,
+      "offlineSeconds": 8.161,
+      "files": {
+        "input": "results/btoa-06-input.png",
+        "generated": "results/btoa-06-generated.png",
+        "reconstructed": "results/btoa-06-reconstructed.png",
+        "error": "results/btoa-06-error.png"
+      },
+      "sha256": {
+        "input": "e4c0a9509b05dd750853fc4f014aba8283e0428301524059570e8180b7949d83",
+        "generated": "f049a07be9d65e92f36c693c6b9726b3d761e1fe12be819e93517d5e2659522c",
+        "reconstructed": "1ca657ede8aeb2141747c3cd1c9b825b6570dd13330a4629fbaca9cd731cdf83",
+        "error": "bd3d0e02e413ad2f840f2f76efe5d12cd01864baf6e6f1e701c9df3bcd875dde"
+      }
+    },
+    {
+      "id": "btoa-07",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #118.png",
+      "sourceSha256": "d721c085654384723383dff10774992171d9feab82f88e1a1ae85c01119eca7a",
+      "cycleMAE": 0.07485317438840866,
+      "cycleRMSE": 0.11896299570798874,
+      "offlineSeconds": 8.194,
+      "files": {
+        "input": "results/btoa-07-input.png",
+        "generated": "results/btoa-07-generated.png",
+        "reconstructed": "results/btoa-07-reconstructed.png",
+        "error": "results/btoa-07-error.png"
+      },
+      "sha256": {
+        "input": "7eaa856c2cd7e6d20d9a7c5fcbc66314a69bd5b3d3c85252073db2969f454027",
+        "generated": "55ae52119317df4e21c0dcf7777a9aa66db080690f0fe6baa19684da34470373",
+        "reconstructed": "5405351e1cf9cd051cd80230dfe0c1775d56d677e2d73a78cd18dd0cabf5849b",
+        "error": "ac7014c1f900f9e1e212838c5a68b43b06377109b37fbed196aabe01bd636f18"
+      }
+    },
+    {
+      "id": "btoa-08",
+      "direction": "BtoA",
+      "source": "Tr2/TrainT2/Image #125.png",
+      "sourceSha256": "0b9605876da25bc26c15fa9e61b748f94ca4eca1e8b836e40836aabf1e00781d",
+      "cycleMAE": 0.07986445724964142,
+      "cycleRMSE": 0.12166441231966019,
+      "offlineSeconds": 8.182,
+      "files": {
+        "input": "results/btoa-08-input.png",
+        "generated": "results/btoa-08-generated.png",
+        "reconstructed": "results/btoa-08-reconstructed.png",
+        "error": "results/btoa-08-error.png"
+      },
+      "sha256": {
+        "input": "e711bb13c826ddedcf6597884d7d0b9ac43b1aa97d4bbe7d6d4751fe5f2f506c",
+        "generated": "6e53835bf7f41f7b8ca1210ee35483dda4ac67f7fdc9dda3ae1420c77d50e016",
+        "reconstructed": "af656c498a699767edf58fb7217b21de4142bb5e2755e841fa3063314c1bcc0d",
+        "error": "2e0e3065965a161d7710635c0cd7242a97766f5d3785e649188e9ce98e3429bb"
+      }
+    }
+  ]
+}
