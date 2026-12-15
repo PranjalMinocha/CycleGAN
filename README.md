@@ -1,5 +1,7 @@
 # CycleGAN — MRI Image Translation
 
+**Live demo: [cyclegan-mri.vercel.app](https://cyclegan-mri.vercel.app/)**
+
 Explore T1 → T2 → T1 and T2 → T1 → T2 using the original saved generator weights. The static website presents **16 precomputed examples**, comparison wipes, cycle reconstructions, absolute-error heatmaps, and file/checkpoint provenance.
 
 ## What runs in the demo
